@@ -1,0 +1,13 @@
+{
+  "default": {
+    "run": {
+      "dep-artifacts": { "basedir": "." },
+      "pluginId": "github.com/hernaneg350/flare-node-plugin/@v0.0.5:default",
+      "params": {
+        "version": "22.24.0",
+        "test_runner": "jest",
+        "node_options": []
+      }
+    }
+  }
+}
